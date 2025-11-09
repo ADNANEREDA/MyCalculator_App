@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <group android:id="@+id/group_calculators"
+        android:checkableBehavior="single"
+        android:title="Calculatrices">
+        <item android:id="@+id/calc_standard"
+            android:orderInCategory="100"
+            android:title="Standard" />
+        <item android:id="@+id/calc_scientifique"
+            android:orderInCategory="101"
+            android:title="Scientifique" />
+        <item android:id="@+id/calc_graphique"
+        android:orderInCategory="102"
+            android:title="Graphique" />
+        <item android:id="@+id/calc_programmeur"
+            android:orderInCategory="103"
+            android:title="Programmeur" />
+    </group>
+    <item android:title="Convertisseurs">
+        <menu>
+            <item android:id="@+id/conv_devise"
+                android:orderInCategory="200"
+                android:title="Devise" />
+            <item android:id="@+id/conv_volume"
+                android:orderInCategory="201"
+                android:title="Volume" />
+            <item android:id="@+id/conv_longueur"
+                android:orderInCategory="202"
+                android:title="longueur" />
+            <item android:id="@+id/conv_poids_masse"
+                android:orderInCategory="203"
+                android:title="Poids et masse" />
+            <item android:id="@+id/conv_temperature"
+                android:orderInCategory="204"
+                android:title="Température" />
+        </menu>
+    </item>
+</menu>
