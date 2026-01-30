@@ -1,0 +1,1 @@
+The MyCalculator_App is designed to demonstrate core Android development concepts, including UI layout management, event handling, and logical processing in Java. It serves as a reliable tool for quick daily calculations.
